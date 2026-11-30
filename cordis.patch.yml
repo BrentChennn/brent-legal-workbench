@@ -1,0 +1,15 @@
+# dsh-workbench：會話右側欄工作臺，事實源是 Obsidian vault 裡的筆記。
+# 本行插在 profile 的 bundle 層；用戶可用自己的 patch 層按 id 覆蓋 config（覆蓋是整段替換）。
+- insert:
+    - id: dsh-workbench
+      name: 'dsh-legal-workbench'
+      config:
+        # Obsidian vault 根目錄與 SOP 子目錄：工作臺列/讀/寫這裡的 md 筆記。
+        vaultRoot: ""          # 首次打開面板時會引導你填寫
+        sopDir: "SOP"
+        # 工作臺自己的筆記（術語表）放這裡，Obsidian 裡同樣可見可改。
+        workbenchDir: "Workbench"
+        # cards.json / prompts.json 留在本機工作區（不是筆記）。
+        dataDir: ""            # 留空則用 ~/.dsh-workbench
+        # 報銷模板：v1 只做存在性檢查，留空即提示未配置。
+        reimbursementTemplate: ""

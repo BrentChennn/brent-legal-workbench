@@ -1,0 +1,58 @@
+{
+    "name":  "dsh-legal-workbench",
+    "version":  "1.2.0",
+    "type":  "module",
+    "description":  "Right-sidebar workbench for DeepSeek Harness: read/write your Obsidian notes, SOP lookup, glossary, global search, optional usage badges.",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "lib/**/*.js",
+                  "locale/*.json",
+                  "icon.svg",
+                  "README.md",
+                  "README.zh.md",
+                  "PRIVACY.md",
+                  "LICENSE"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-conversation",
+                                              "@deepseek-ai/dsh-client-ui-sidebar-right"
+                                          ]
+                           }
+            },
+    "license":  "MIT",
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "deepseek-harness",
+                     "legal",
+                     "obsidian",
+                     "workbench",
+                     "lawfirm"
+                 ],
+    "engines":  {
+                    "dsh":  "\u003e=0.2.0"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/BrentChennn/dsh-legal-workbench.git"
+                   },
+    "homepage":  "https://github.com/BrentChennn/dsh-legal-workbench#readme",
+    "bugs":  {
+                 "url":  "https://github.com/BrentChennn/dsh-legal-workbench/issues"
+             }
+}
