@@ -16,8 +16,8 @@ const sample = [
   '',
   '## 待辦',
   '',
-  '- [ ] 寄合約給 Hailo',
-  '- [x] 回覆文曄',
+  '- [ ] 寄合約給客戶A',
+  '- [x] 回覆客戶B',
   '',
   '## 會議',
   '',
@@ -26,12 +26,12 @@ const sample = [
 ].join('\n')
 
 const toggled = toggleTaskLine(sample, 9, true)
-check('toggle 第 9 行打勾', toggled.text.split('\n')[8], '- [x] 寄合約給 Hailo')
+check('toggle 第 9 行打勾', toggled.text.split('\n')[8], '- [x] 寄合約給客戶A')
 check('toggle 只改一行', toggled.text.split('\n').length, sample.split('\n').length)
 check('toggle changed', toggled.changed, true)
 
 const untoggled = toggleTaskLine(toggled.text, 9, false)
-check('toggle 取消', untoggled.text.split('\n')[8], '- [ ] 寄合約給 Hailo')
+check('toggle 取消', untoggled.text.split('\n')[8], '- [ ] 寄合約給客戶A')
 
 let err = null
 try { toggleTaskLine(sample, 5, true) } catch (error) { err = error }
