@@ -49,10 +49,10 @@
                 },
     "repository":  {
                        "type":  "git",
-                       "url":  "https://github.com/BrentChennn/dsh-legal-workbench.git"
+                       "url":  "https://github.com/BrentChennn/brent-legal-workbench.git"
                    },
-    "homepage":  "https://github.com/BrentChennn/dsh-legal-workbench#readme",
+    "homepage":  "https://github.com/BrentChennn/brent-legal-workbench#readme",
     "bugs":  {
-                 "url":  "https://github.com/BrentChennn/dsh-legal-workbench/issues"
+                 "url":  "https://github.com/BrentChennn/brent-legal-workbench/issues"
              }
 }
